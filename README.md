@@ -2,8 +2,8 @@
 <h3>AIM:</h3>
 <h3>NAME : K S Vinay Suhirthan</h3>
 <h3>REGISTER NO : 212224230305</h3>
-<h3>EX. NO</h3>
-<h3>DATE</h3>
+<h3>EX. NO 4 </h3>
+<h3>DATE : 05-12-26</h3>
 <h1> <align=center> MATRIX ADDITION WITH UNIFIED MEMORY </h3>
   Refer to the program sumMatrixGPUManaged.cu. Would removing the memsets below affect performance? If you can, check performance with nvprof or nvvp.</h3>
 
